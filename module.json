@@ -1,0 +1,11 @@
+{
+    "summary": "Standalone implementation of Zygisk.",
+    "sourceUrl": "https://github.com/Dr-TSNG/ZygiskNext",
+    "additionalAuthors": [
+        {
+            "type": "add",
+            "name": "Dr-TSNG",
+            "link": "https://github.com/Dr-TSNG"
+        }
+    ]
+}
